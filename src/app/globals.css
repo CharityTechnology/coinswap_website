@@ -1,16 +1,19 @@
 @import "tailwindcss";
 
 @theme {
-  --color-primary: #2563eb;
-  --color-secondary: #0f172a;
-  --color-accent: #f59e0b;
-  --color-surface: #f8fafc;
-  --color-ink: #0f172a;
+  --color-primary: #010f8c;
+  --color-secondary: #0b2545;
+  --color-accent: #fdd90a;
+  --color-gold: #d9a441;
+  --color-action: #f4a31f;
+  --color-surface: #f4faf8;
+  --color-ink: #0b2545;
   --color-muted: #64748b;
 }
 
 @theme inline {
   --font-sans: var(--font-jakarta);
+  --font-heading: var(--font-poppins);
 }
 
 body {

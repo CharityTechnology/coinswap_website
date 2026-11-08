@@ -1,12 +1,21 @@
-import { Section } from "@/components/layout/section";
+import { CoinExplorer } from "@/features/home/sections/coin-explorer";
+import { Contact } from "@/features/home/sections/contact";
+import { Gains } from "@/features/home/sections/gains";
+import { Hero } from "@/features/home/sections/hero";
+import { HowItWorks } from "@/features/home/sections/how-it-works";
+import { Security } from "@/features/home/sections/security";
+import { WhyCoinswap } from "@/features/home/sections/why-coinswap";
 
 export default function HomePage() {
   return (
-    <main>
-      <Section>
-        <h1 className="text-3xl font-bold">Project Name</h1>
-        <p className="mt-2 text-gray-600">Boilerplate is running.</p>
-      </Section>
-    </main>
+    <>
+      <Hero />
+      <CoinExplorer />
+      <WhyCoinswap />
+      <Security />
+      <Gains />
+      <HowItWorks />
+      <Contact />
+    </>
   );
 }
